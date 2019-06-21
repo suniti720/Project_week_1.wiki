@@ -1,0 +1,46 @@
+The tutorial can be divided into two parts 1) install the Cap Hat on your Raspberry Pi, have it send messages to Spacebrew, and receive Spacebrew messages in Unity 2) 
+
+MATERIALS  
+
+Hardware 
+1 x Raspberry Pi 3
+1 x Capacitive Touch Sensor Hat
+10 x Alligator Clips
+9 x water containers
+
+Software 
+Unity - version 2017.3.0f3
+Spacebrew
+Terminal for MAc
+Mixed Reality Hardware Kit Library
+[Spacebrew Library for Python]
+
+Step by step instructions: 
+
+Assemble hardware
+
+Step 1: Solder the Sensor chip to the Raspberry Pi
+Attach cap hat to the pi
+(Attach a picture)
+
+Step 2: Connect Raspberry Pi (“Pi”) to Spacebrew and set it up
+Set up our Pi to enable access through Wi-Fi instead of USB cable
+Install Mixed Reality Hardware Kit Library (“MRHKL”) onto our Pi
+Log in to our Pi using the terminal via:
+ssh pi@[address our Pi received from wifi router]
+Install netatalk by entering: sudo apt-get install netatalk
+
+Perform the software steps on Adafruit page: https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software
+
+
+
+Step 3: 
+
+
+
+
+
+
+
+
+
