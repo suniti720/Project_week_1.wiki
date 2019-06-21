@@ -11,7 +11,7 @@ Hardware
 Software 
 Unity - version 2017.3.0f3
 Spacebrew
-Terminal for MAc
+Terminal for Mac
 Mixed Reality Hardware Kit Library
 [Spacebrew Library for Python]
 
@@ -30,11 +30,30 @@ Log in to our Pi using the terminal via:
 ssh pi@[address our Pi received from wifi router]
 Install netatalk by entering: sudo apt-get install netatalk
 
-Perform the software steps on Adafruit page: https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software
+Perform the software steps on Adafruit page: https://learn.adafruit.com/mpr121-capacitive-touch-sensor-on-raspberry-pi-and-beaglebone-black/software!
+
+Download the MRHT folder
+
+Step 3: Arrange folders on your pi
+
+connect to your Pi
+Navigate to the Adafruit_Python_MPR121 folder.
+Copy the folder Spacebrew from the Mixed-Reality-Hardware-Toolkit into Adafruit_Python_MPR121.
+Make sure pySpacebrew is also in Adafruit_Python_MPR121 > Python > examples
+
+Step 4: Test the sensor
+
+Run simpletest.py from Adafruit_Python_MPR121 > examples by entering sudo python simpletest.py in terminal
+You should see the result printed in the console when you touch the different touch pins
 
 
 
-Step 3: 
+
+
+Download and place caphat_pub.py into Adafruit_Python_MPR121 > Python > examples.
+
+pi@ade-pi:~/Adafruit_Python_MPR121/examples/pySpacebrew $ sudo pip install websocket
+Run caphat_pub.py in terminal to confirm it's working. Tap on pin 0 and it should look like this: 
 
 
 
